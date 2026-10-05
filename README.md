@@ -1,16 +1,17 @@
 # Resume Toolkit
 
-**Write a resume from scratch or critique the one you have - ATS-optimized, seniority-aware, delivered as .docx.** — built in-house by [Skill&nbsp;Me](https://skillme.dev).
+**Write a resume from scratch or critique the one you have - ATS-optimized, seniority-aware, delivered as .docx.** — built in-house by [Skill&nbsp;Me](https://skillme.dev/?utm_source=github&utm_medium=readme&utm_campaign=pack-resume-toolkit).
 
 A two-skill loop for getting a resume right. Resume Writer runs a short elicitation, then drafts a complete ATS-optimized resume - tailored summary, STAR-format action-verb bullets quantified wherever possible, clean standard sections - and exports a .docx. Resume Reviewer critiques an existing resume against a scored rubric (impact, ATS readiness, clarity, format/length), returns a prioritized fix list, rewrites the weakest bullets, and runs a keyword gap analysis against a target job description - also as a .docx. The two hand off to each other: review, then rebuild clean. Both are seniority-aware (IC vs manager vs executive), carry a strong action-verb library, follow ATS best practices throughout, and give honest, direct feedback.
 
-⭐ **If this is useful, star the repo** — it's how we gauge what to build next.
-
 ## Install
 
-- **From the catalog:** [skillme.dev/pack/resume-toolkit](https://skillme.dev/pack/resume-toolkit) — install the whole pack into Claude in one step.
+- **Claude, ChatGPT, Codex, Cursor (connector):** [install the whole pack from skillme.dev](https://skillme.dev/pack/resume-toolkit?utm_source=github&utm_medium=readme&utm_campaign=pack-resume-toolkit) — one connection, then ask for any skill by name.
+- **As files for Codex, Cursor, or Claude Code:** `npx @skillme/cli add resume-writer resume-reviewer --target all`
 - **With the skills CLI:** `npx skills add SkillMedev/resume-toolkit`
-- **Manually:** copy any `skills/<slug>/SKILL.md` into your Claude skills directory.
+- **Manually:** copy any `skills/<slug>/SKILL.md` into `.agents/skills/`, `.cursor/skills/`, or `.claude/skills/`.
+
+⭐ **If this is useful, star the repo** — it's how we gauge what to build next.
 
 ## Skills in this pack
 
@@ -20,4 +21,4 @@ A two-skill loop for getting a resume right. Resume Writer runs a short elicitat
 ## License
 
 MIT — see [LICENSE](LICENSE). Skills are portable `SKILL.md` files; the canonical
-copies live in the [Skill&nbsp;Me catalog](https://skillme.dev).
+copies live in the [Skill&nbsp;Me catalog](https://skillme.dev/browse?utm_source=github&utm_medium=readme&utm_campaign=pack-resume-toolkit).
